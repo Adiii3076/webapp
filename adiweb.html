@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebKraft Studio | Aditya Nevase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: linear-gradient(135deg, #005c97, #363795);
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 50px;
+      background: rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #fff;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #e0e0e0;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00e1ff;
+    }
+
+    .hero {
+      padding: 120px 20px 80px;
+      text-align: center;
+      background: radial-gradient(circle at center, #1f1f1f, #0e1a3a);
+    }
+
+    .hero img {
+      width: 150px;
+      height: 150px;
+      margin-bottom: 20px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 15px rgba(0, 225, 255, 0.5));
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      color: #fff;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #c9c9c9;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      background: #00e1ff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+      background: #00b3cc;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 100px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2.section-title {
+      font-size: 2rem;
+      color: #00e1ff;
+      margin-bottom: 30px;
+      border-left: 5px solid #00e1ff;
+      padding-left: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 30px rgba(0, 225, 255, 0.2);
+    }
+
+    .card h3 {
+      color: #00e1ff;
+      margin-bottom: 12px;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #d9d9d9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0, 0, 0, 0.3);
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>WebKraft Studio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+   
+    <h2>Transform Your Ideas Into Powerful Websites</h2>
+    <p>From concept to code, we build your digital identity.</p>
+    <a href="#contact" class="btn">Let’s Build Together</a>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p><strong>Aditya Nevase</strong> — Full Stack Web Developer & Co-founder, WebKraft Studio.  
+      We specialize in designing fast, reliable, and aesthetic digital platforms tailored to your brand.  
+      Whether it’s a portfolio, business site, or a full-scale e-commerce solution — we turn your vision into reality with cutting-edge technology and clean design.</p>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>💻 Website Design & Development</h3>
+        <p>Custom, responsive, and high-performance websites built for your brand.</p>
+      </div>
+      <div class="card">
+        <h3>⚙️ Full Stack Solutions</h3>
+        <p>End-to-end development with seamless backend and frontend integration.</p>
+      </div>
+      <div class="card">
+        <h3>🌐 Domain & Hosting Setup</h3>
+        <p>Complete setup and deployment with reliable and secure hosting services.</p>
+      </div>
+      <div class="card">
+        <h3>📄 Landing Pages & Portfolios</h3>
+        <p>Modern, aesthetic pages designed to attract clients and showcase your work.</p>
+      </div>
+      <div class="card">
+        <h3>🛒 E-commerce Development</h3>
+        <p>Build powerful online stores with smooth payment and inventory integration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>📧 Email: <strong>anevase07@gmail.com</strong></p>
+    <p>📞 Phone: <strong>+91 9860906237</strong></p>
+    <!-- <p>🌐 Website: <a href="https://www.webkraftstudio.com" target="_blank">www.webkraftstudio.com</a></p> -->
+    <p>📍 Pune, Maharashtra</p>
+    <p style="margin-top: 20px;">Let’s build your digital presence today!</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 WebKraft Studio | Designed by Aditya Nevase</p>
+  </footer>
+</body>
+</html>
